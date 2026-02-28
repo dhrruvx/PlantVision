@@ -1,0 +1,532 @@
+[
+    {
+        "id": "1",
+        "name": "Spinach",
+        "scientificName": "Spinacia oleracea",
+        "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=800",
+        "category": "Leafy Green",
+        "description": "Spinach is a leafy green flowering plant native to central and western Asia. It is an annual plant growing as tall as 30 cm. Spinach may overwinter in temperate regions.",
+        "nutrients": [
+            {
+                "name": "Vitamin A",
+                "value": "469",
+                "unit": "μg",
+                "dailyValue": 52
+            },
+            {
+                "name": "Vitamin C",
+                "value": "28",
+                "unit": "mg",
+                "dailyValue": 34
+            },
+            {
+                "name": "Iron",
+                "value": "2.7",
+                "unit": "mg",
+                "dailyValue": 15
+            },
+            {
+                "name": "Calcium",
+                "value": "99",
+                "unit": "mg",
+                "dailyValue": 10
+            },
+            {
+                "name": "Fiber",
+                "value": "2.2",
+                "unit": "g",
+                "dailyValue": 9
+            },
+            {
+                "name": "Protein",
+                "value": "2.9",
+                "unit": "g",
+                "dailyValue": 6
+            }
+        ],
+        "benefits": [
+            "Improves eye health",
+            "Reduces oxidative stress",
+            "Helps prevent cancer",
+            "Reduces blood pressure",
+            "Supports bone health"
+        ]
+    },
+    {
+        "id": "2",
+        "name": "Tomato",
+        "scientificName": "Solanum lycopersicum",
+        "image": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=800",
+        "category": "Fruit",
+        "description": "The tomato is the edible berry of the plant Solanum lycopersicum. Tomatoes are a significant source of umami flavor and are a key ingredient in many cuisines around the world.",
+        "nutrients": [
+            {
+                "name": "Vitamin C",
+                "value": "14",
+                "unit": "mg",
+                "dailyValue": 17
+            },
+            {
+                "name": "Vitamin K",
+                "value": "7.9",
+                "unit": "μg",
+                "dailyValue": 10
+            },
+            {
+                "name": "Potassium",
+                "value": "237",
+                "unit": "mg",
+                "dailyValue": 5
+            },
+            {
+                "name": "Folate",
+                "value": "15",
+                "unit": "μg",
+                "dailyValue": 4
+            },
+            {
+                "name": "Lycopene",
+                "value": "2573",
+                "unit": "μg",
+                "dailyValue": 0
+            },
+            {
+                "name": "Fiber",
+                "value": "1.2",
+                "unit": "g",
+                "dailyValue": 5
+            }
+        ],
+        "benefits": [
+            "Rich in antioxidants",
+            "Supports heart health",
+            "Improves skin health",
+            "May reduce cancer risk",
+            "Supports digestive health"
+        ]
+    },
+    {
+        "id": "3",
+        "name": "Broccoli",
+        "scientificName": "Brassica oleracea",
+        "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=800",
+        "category": "Vegetable",
+        "description": "Broccoli is an edible green plant in the cabbage family whose large flowering head and stalk is eaten as a vegetable. It is high in vitamin C and dietary fiber.",
+        "nutrients": [
+            {
+                "name": "Vitamin C",
+                "value": "89",
+                "unit": "mg",
+                "dailyValue": 107
+            },
+            {
+                "name": "Vitamin K",
+                "value": "102",
+                "unit": "μg",
+                "dailyValue": 127
+            },
+            {
+                "name": "Folate",
+                "value": "63",
+                "unit": "μg",
+                "dailyValue": 16
+            },
+            {
+                "name": "Fiber",
+                "value": "2.6",
+                "unit": "g",
+                "dailyValue": 10
+            },
+            {
+                "name": "Potassium",
+                "value": "316",
+                "unit": "mg",
+                "dailyValue": 7
+            },
+            {
+                "name": "Protein",
+                "value": "2.8",
+                "unit": "g",
+                "dailyValue": 6
+            }
+        ],
+        "benefits": [
+            "Powerful antioxidant properties",
+            "Supports immune system",
+            "Promotes bone health",
+            "May improve digestion",
+            "Supports heart health"
+        ]
+    },
+    {
+        "id": "4",
+        "name": "Carrot",
+        "scientificName": "Daucus carota",
+        "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=800",
+        "category": "Vegetable",
+        "description": "The carrot is a root vegetable, typically orange in color, though purple, black, red, white, and yellow cultivars exist. They are a domesticated form of the wild carrot.",
+        "nutrients": [
+            {
+                "name": "Vitamin A",
+                "value": "835",
+                "unit": "μg",
+                "dailyValue": 93
+            },
+            {
+                "name": "Beta-carotene",
+                "value": "8285",
+                "unit": "μg",
+                "dailyValue": 0
+            },
+            {
+                "name": "Fiber",
+                "value": "2.8",
+                "unit": "g",
+                "dailyValue": 11
+            },
+            {
+                "name": "Vitamin K",
+                "value": "13",
+                "unit": "μg",
+                "dailyValue": 16
+            },
+            {
+                "name": "Potassium",
+                "value": "320",
+                "unit": "mg",
+                "dailyValue": 7
+            },
+            {
+                "name": "Vitamin C",
+                "value": "6",
+                "unit": "mg",
+                "dailyValue": 7
+            }
+        ],
+        "benefits": [
+            "Excellent for eye health",
+            "May lower cholesterol",
+            "Supports weight loss",
+            "Boosts immune system",
+            "Promotes healthy skin"
+        ]
+    },
+    {
+        "id": "5",
+        "name": "Kale",
+        "scientificName": "Brassica oleracea var. sabellica",
+        "image": "https://images.unsplash.com/photo-1590777675897-ff3834d05c9b?w=800",
+        "category": "Leafy Green",
+        "description": "Kale is a nutrient-dense superfood and a member of the cabbage family. It's one of the most nutrient-dense foods on the planet, loaded with beneficial compounds.",
+        "nutrients": [
+            {
+                "name": "Vitamin K",
+                "value": "390",
+                "unit": "μg",
+                "dailyValue": 488
+            },
+            {
+                "name": "Vitamin A",
+                "value": "241",
+                "unit": "μg",
+                "dailyValue": 27
+            },
+            {
+                "name": "Vitamin C",
+                "value": "93",
+                "unit": "mg",
+                "dailyValue": 112
+            },
+            {
+                "name": "Calcium",
+                "value": "135",
+                "unit": "mg",
+                "dailyValue": 14
+            },
+            {
+                "name": "Fiber",
+                "value": "4.1",
+                "unit": "g",
+                "dailyValue": 16
+            },
+            {
+                "name": "Iron",
+                "value": "1.6",
+                "unit": "mg",
+                "dailyValue": 9
+            }
+        ],
+        "benefits": [
+            "Extremely nutrient-dense",
+            "Powerful antioxidant",
+            "Excellent source of vitamin C",
+            "May help lower cholesterol",
+            "Supports heart health"
+        ]
+    },
+    {
+        "id": "6",
+        "name": "Bell Pepper",
+        "scientificName": "Capsicum annuum",
+        "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=800",
+        "category": "Vegetable",
+        "description": "Bell peppers are the fruit of plants in the Grossum cultivar group of the species Capsicum annuum. They are mild, sweet peppers available in various colors.",
+        "nutrients": [
+            {
+                "name": "Vitamin C",
+                "value": "128",
+                "unit": "mg",
+                "dailyValue": 154
+            },
+            {
+                "name": "Vitamin A",
+                "value": "157",
+                "unit": "μg",
+                "dailyValue": 17
+            },
+            {
+                "name": "Vitamin B6",
+                "value": "0.3",
+                "unit": "mg",
+                "dailyValue": 17
+            },
+            {
+                "name": "Folate",
+                "value": "46",
+                "unit": "μg",
+                "dailyValue": 12
+            },
+            {
+                "name": "Fiber",
+                "value": "2.1",
+                "unit": "g",
+                "dailyValue": 8
+            },
+            {
+                "name": "Vitamin E",
+                "value": "1.6",
+                "unit": "mg",
+                "dailyValue": 11
+            }
+        ],
+        "benefits": [
+            "Extremely high in vitamin C",
+            "Rich in antioxidants",
+            "May improve eye health",
+            "Supports immune function",
+            "Promotes healthy skin"
+        ]
+    },
+    {
+        "id": "7",
+        "name": "Avocado",
+        "scientificName": "Persea americana",
+        "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=800",
+        "category": "Fruit",
+        "description": "The avocado is a tree originating in the Americas which is likely native to the highland regions of south-central Mexico. The fruit is botanically a large berry containing a single large seed.",
+        "nutrients": [
+            {
+                "name": "Healthy Fats",
+                "value": "15",
+                "unit": "g",
+                "dailyValue": 19
+            },
+            {
+                "name": "Fiber",
+                "value": "7",
+                "unit": "g",
+                "dailyValue": 27
+            },
+            {
+                "name": "Potassium",
+                "value": "485",
+                "unit": "mg",
+                "dailyValue": 10
+            },
+            {
+                "name": "Vitamin K",
+                "value": "21",
+                "unit": "μg",
+                "dailyValue": 26
+            },
+            {
+                "name": "Folate",
+                "value": "81",
+                "unit": "μg",
+                "dailyValue": 20
+            },
+            {
+                "name": "Vitamin E",
+                "value": "2.1",
+                "unit": "mg",
+                "dailyValue": 14
+            }
+        ],
+        "benefits": [
+            "Heart-healthy fats",
+            "Loaded with fiber",
+            "May lower cholesterol",
+            "Rich in potassium",
+            "Supports eye health"
+        ]
+    },
+    {
+        "id": "8",
+        "name": "Cucumber",
+        "scientificName": "Cucumis sativus",
+        "image": "https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=800",
+        "category": "Vegetable",
+        "description": "Cucumber is a widely cultivated creeping vine plant that bears cucumiform fruits, which are used as vegetables. It's composed of about 96% water and is very refreshing.",
+        "nutrients": [
+            {
+                "name": "Vitamin K",
+                "value": "16.4",
+                "unit": "μg",
+                "dailyValue": 21
+            },
+            {
+                "name": "Vitamin C",
+                "value": "2.8",
+                "unit": "mg",
+                "dailyValue": 3
+            },
+            {
+                "name": "Potassium",
+                "value": "147",
+                "unit": "mg",
+                "dailyValue": 3
+            },
+            {
+                "name": "Magnesium",
+                "value": "13",
+                "unit": "mg",
+                "dailyValue": 3
+            },
+            {
+                "name": "Fiber",
+                "value": "0.5",
+                "unit": "g",
+                "dailyValue": 2
+            },
+            {
+                "name": "Water",
+                "value": "95",
+                "unit": "g",
+                "dailyValue": 0
+            }
+        ],
+        "benefits": [
+            "Excellent hydration",
+            "May aid weight loss",
+            "Supports digestive health",
+            "May lower blood sugar",
+            "Promotes skin health"
+        ]
+    },
+    {
+        "id": "9",
+        "name": "Sweet Potato",
+        "scientificName": "Ipomoea batatas",
+        "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=800",
+        "category": "Vegetable",
+        "description": "The sweet potato is a dicotyledonous plant that belongs to the bindweed or morning glory family. Its large, starchy, sweet-tasting tuberous roots are a root vegetable.",
+        "nutrients": [
+            {
+                "name": "Vitamin A",
+                "value": "961",
+                "unit": "μg",
+                "dailyValue": 107
+            },
+            {
+                "name": "Vitamin C",
+                "value": "20",
+                "unit": "mg",
+                "dailyValue": 24
+            },
+            {
+                "name": "Fiber",
+                "value": "3",
+                "unit": "g",
+                "dailyValue": 12
+            },
+            {
+                "name": "Potassium",
+                "value": "337",
+                "unit": "mg",
+                "dailyValue": 7
+            },
+            {
+                "name": "Manganese",
+                "value": "0.3",
+                "unit": "mg",
+                "dailyValue": 13
+            },
+            {
+                "name": "Vitamin B6",
+                "value": "0.2",
+                "unit": "mg",
+                "dailyValue": 12
+            }
+        ],
+        "benefits": [
+            "Highly nutritious",
+            "Promotes gut health",
+            "May support vision",
+            "May enhance brain function",
+            "May support immune system"
+        ]
+    },
+    {
+        "id": "10",
+        "name": "Basil",
+        "scientificName": "Ocimum basilicum",
+        "image": "https://images.unsplash.com/photo-1618375569909-3c8616cf7733?w=800",
+        "category": "Herb",
+        "description": "Basil is a culinary herb of the family Lamiaceae. It is a tender plant, and is used in cuisines worldwide. Depending on the species and cultivar, the leaves may taste somewhat like anise.",
+        "nutrients": [
+            {
+                "name": "Vitamin K",
+                "value": "415",
+                "unit": "μg",
+                "dailyValue": 519
+            },
+            {
+                "name": "Vitamin A",
+                "value": "264",
+                "unit": "μg",
+                "dailyValue": 29
+            },
+            {
+                "name": "Manganese",
+                "value": "1.1",
+                "unit": "mg",
+                "dailyValue": 48
+            },
+            {
+                "name": "Iron",
+                "value": "3.2",
+                "unit": "mg",
+                "dailyValue": 18
+            },
+            {
+                "name": "Calcium",
+                "value": "177",
+                "unit": "mg",
+                "dailyValue": 18
+            },
+            {
+                "name": "Vitamin C",
+                "value": "18",
+                "unit": "mg",
+                "dailyValue": 22
+            }
+        ],
+        "benefits": [
+            "Rich in antioxidants",
+            "May reduce inflammation",
+            "Supports mental health",
+            "May fight infections",
+            "Supports cardiovascular health"
+        ]
+    }
+]

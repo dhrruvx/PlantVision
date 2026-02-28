@@ -1,0 +1,413 @@
+[
+    {
+        "id": "1",
+        "plantId": "1",
+        "title": "Creamy Spinach Pasta",
+        "thumbnail": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "15 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "A delicious and creamy spinach pasta that's ready in just 15 minutes. Perfect for a quick weeknight dinner.",
+        "ingredients": [
+            "Pasta",
+            "Fresh spinach",
+            "Cream",
+            "Garlic",
+            "Parmesan cheese",
+            "Olive oil",
+            "Salt & pepper"
+        ]
+    },
+    {
+        "id": "2",
+        "plantId": "1",
+        "title": "Spinach and Feta Stuffed Chicken",
+        "thumbnail": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "30 min",
+        "difficulty": "Medium",
+        "servings": 4,
+        "description": "Juicy chicken breasts stuffed with spinach and feta cheese, baked to perfection.",
+        "ingredients": [
+            "Chicken breast",
+            "Spinach",
+            "Feta cheese",
+            "Garlic",
+            "Olive oil",
+            "Herbs",
+            "Lemon"
+        ]
+    },
+    {
+        "id": "3",
+        "plantId": "2",
+        "title": "Classic Tomato Bruschetta",
+        "thumbnail": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "10 min",
+        "difficulty": "Easy",
+        "servings": 6,
+        "description": "Fresh tomatoes on toasted bread with basil and garlic. A perfect appetizer for any occasion.",
+        "ingredients": [
+            "Tomatoes",
+            "Baguette",
+            "Basil",
+            "Garlic",
+            "Olive oil",
+            "Balsamic vinegar",
+            "Salt"
+        ]
+    },
+    {
+        "id": "4",
+        "plantId": "2",
+        "title": "Homemade Tomato Soup",
+        "thumbnail": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "25 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Rich and creamy tomato soup made from fresh tomatoes. Comfort food at its finest.",
+        "ingredients": [
+            "Tomatoes",
+            "Onion",
+            "Garlic",
+            "Vegetable broth",
+            "Cream",
+            "Basil",
+            "Olive oil"
+        ]
+    },
+    {
+        "id": "5",
+        "plantId": "2",
+        "title": "Caprese Salad",
+        "thumbnail": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "5 min",
+        "difficulty": "Easy",
+        "servings": 2,
+        "description": "Simple Italian salad with fresh tomatoes, mozzarella, and basil.",
+        "ingredients": [
+            "Tomatoes",
+            "Mozzarella",
+            "Basil",
+            "Olive oil",
+            "Balsamic glaze",
+            "Salt",
+            "Pepper"
+        ]
+    },
+    {
+        "id": "6",
+        "plantId": "3",
+        "title": "Roasted Broccoli with Garlic",
+        "thumbnail": "https://images.unsplash.com/photo-1628773822503-930a7eaecf80?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "20 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Perfectly roasted broccoli with crispy edges and garlic flavor.",
+        "ingredients": [
+            "Broccoli",
+            "Garlic",
+            "Olive oil",
+            "Lemon juice",
+            "Parmesan",
+            "Salt",
+            "Pepper"
+        ]
+    },
+    {
+        "id": "7",
+        "plantId": "3",
+        "title": "Broccoli Cheddar Soup",
+        "thumbnail": "https://images.unsplash.com/photo-1547592180-85f173990554?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "30 min",
+        "difficulty": "Medium",
+        "servings": 6,
+        "description": "Creamy and cheesy broccoli soup that's perfect for cold days.",
+        "ingredients": [
+            "Broccoli",
+            "Cheddar cheese",
+            "Onion",
+            "Garlic",
+            "Vegetable broth",
+            "Cream",
+            "Butter"
+        ]
+    },
+    {
+        "id": "8",
+        "plantId": "4",
+        "title": "Honey Glazed Carrots",
+        "thumbnail": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "15 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Sweet and tender carrots glazed with honey and butter.",
+        "ingredients": [
+            "Carrots",
+            "Honey",
+            "Butter",
+            "Thyme",
+            "Salt",
+            "Pepper"
+        ]
+    },
+    {
+        "id": "9",
+        "plantId": "4",
+        "title": "Carrot Ginger Soup",
+        "thumbnail": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "25 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Smooth and flavorful carrot soup with a hint of ginger.",
+        "ingredients": [
+            "Carrots",
+            "Ginger",
+            "Onion",
+            "Vegetable broth",
+            "Coconut milk",
+            "Garlic",
+            "Spices"
+        ]
+    },
+    {
+        "id": "10",
+        "plantId": "5",
+        "title": "Kale Caesar Salad",
+        "thumbnail": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "10 min",
+        "difficulty": "Easy",
+        "servings": 2,
+        "description": "A healthier twist on Caesar salad using nutrient-rich kale.",
+        "ingredients": [
+            "Kale",
+            "Caesar dressing",
+            "Parmesan",
+            "Croutons",
+            "Lemon",
+            "Garlic"
+        ]
+    },
+    {
+        "id": "11",
+        "plantId": "5",
+        "title": "Kale Chips",
+        "thumbnail": "https://images.unsplash.com/photo-1590777675897-ff3834d05c9b?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "20 min",
+        "difficulty": "Easy",
+        "servings": 2,
+        "description": "Crispy, healthy kale chips - a perfect snack alternative.",
+        "ingredients": [
+            "Kale",
+            "Olive oil",
+            "Sea salt",
+            "Nutritional yeast",
+            "Garlic powder"
+        ]
+    },
+    {
+        "id": "12",
+        "plantId": "6",
+        "title": "Stuffed Bell Peppers",
+        "thumbnail": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "40 min",
+        "difficulty": "Medium",
+        "servings": 4,
+        "description": "Colorful bell peppers stuffed with rice, vegetables, and cheese.",
+        "ingredients": [
+            "Bell peppers",
+            "Rice",
+            "Ground meat",
+            "Onion",
+            "Tomato sauce",
+            "Cheese",
+            "Spices"
+        ]
+    },
+    {
+        "id": "13",
+        "plantId": "6",
+        "title": "Fajita Vegetables",
+        "thumbnail": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "15 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Sizzling bell peppers and onions with Mexican spices.",
+        "ingredients": [
+            "Bell peppers",
+            "Onions",
+            "Fajita seasoning",
+            "Lime",
+            "Olive oil",
+            "Cilantro"
+        ]
+    },
+    {
+        "id": "14",
+        "plantId": "7",
+        "title": "Avocado Toast",
+        "thumbnail": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "5 min",
+        "difficulty": "Easy",
+        "servings": 2,
+        "description": "Classic avocado toast with a perfect blend of flavors.",
+        "ingredients": [
+            "Avocado",
+            "Bread",
+            "Lemon",
+            "Red pepper flakes",
+            "Salt",
+            "Olive oil"
+        ]
+    },
+    {
+        "id": "15",
+        "plantId": "7",
+        "title": "Guacamole",
+        "thumbnail": "https://images.unsplash.com/photo-1623961990059-e9d5a7a6e9c6?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "10 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Fresh and zesty guacamole perfect for dipping.",
+        "ingredients": [
+            "Avocado",
+            "Tomato",
+            "Onion",
+            "Cilantro",
+            "Lime",
+            "Jalapeño",
+            "Salt"
+        ]
+    },
+    {
+        "id": "16",
+        "plantId": "8",
+        "title": "Cucumber Salad",
+        "thumbnail": "https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "10 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Refreshing cucumber salad with a tangy dressing.",
+        "ingredients": [
+            "Cucumber",
+            "Red onion",
+            "Dill",
+            "Vinegar",
+            "Sugar",
+            "Salt",
+            "Pepper"
+        ]
+    },
+    {
+        "id": "17",
+        "plantId": "8",
+        "title": "Tzatziki Sauce",
+        "thumbnail": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "15 min",
+        "difficulty": "Easy",
+        "servings": 6,
+        "description": "Creamy Greek yogurt sauce with cucumber and herbs.",
+        "ingredients": [
+            "Cucumber",
+            "Greek yogurt",
+            "Garlic",
+            "Dill",
+            "Lemon",
+            "Olive oil",
+            "Salt"
+        ]
+    },
+    {
+        "id": "18",
+        "plantId": "9",
+        "title": "Roasted Sweet Potato",
+        "thumbnail": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "35 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Perfectly roasted sweet potatoes with crispy edges.",
+        "ingredients": [
+            "Sweet potato",
+            "Olive oil",
+            "Cinnamon",
+            "Salt",
+            "Pepper",
+            "Honey"
+        ]
+    },
+    {
+        "id": "19",
+        "plantId": "9",
+        "title": "Sweet Potato Fries",
+        "thumbnail": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "30 min",
+        "difficulty": "Easy",
+        "servings": 4,
+        "description": "Crispy baked sweet potato fries - a healthier alternative.",
+        "ingredients": [
+            "Sweet potato",
+            "Olive oil",
+            "Paprika",
+            "Garlic powder",
+            "Salt",
+            "Pepper"
+        ]
+    },
+    {
+        "id": "20",
+        "plantId": "10",
+        "title": "Pesto Sauce",
+        "thumbnail": "https://images.unsplash.com/photo-1618375569909-3c8616cf7733?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "10 min",
+        "difficulty": "Easy",
+        "servings": 8,
+        "description": "Fresh homemade basil pesto - perfect for pasta and more.",
+        "ingredients": [
+            "Basil",
+            "Pine nuts",
+            "Parmesan",
+            "Garlic",
+            "Olive oil",
+            "Lemon",
+            "Salt"
+        ]
+    },
+    {
+        "id": "21",
+        "plantId": "10",
+        "title": "Caprese Skewers",
+        "thumbnail": "https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?w=400",
+        "videoUrl": "dQw4w9WgXcQ",
+        "duration": "10 min",
+        "difficulty": "Easy",
+        "servings": 6,
+        "description": "Easy appetizer with tomatoes, mozzarella, and fresh basil.",
+        "ingredients": [
+            "Basil",
+            "Cherry tomatoes",
+            "Mozzarella balls",
+            "Balsamic glaze",
+            "Olive oil",
+            "Salt"
+        ]
+    }
+]
